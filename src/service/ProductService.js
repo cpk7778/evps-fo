@@ -7,59 +7,59 @@ export const ProductService = {
                 name: 'Steam Boiler Excess O2 최적화',
                 description: '보일러에 Excess O2 센서와 CO2 센서를 설치하여, 실시간으로 측정된 데이터를 기반으로 연소 공정(LNG 밸브 및 Air 댐퍼)을 자동 제어함으로써 연소 효율을 극대화',
                 image: 'bamboo-watch.jpg',
-                price: 65,
-                category: 'Infra운영팀',
-                quantity: 24,
-                inventoryStatus: '전진형 PM, 한규진PM, 유희선 PM',
-                rating: 5
+                invest: 4.2,
+                org: 'Infra운영팀',
+                saving: 3.3,
+                emp: '전진형 PM, 한규진PM, 유희선 PM',
+                roi: 1.3
             },
             {
                 id: '1001',
                 site: 'OH2',
                 name: 'Hot Oil Heater Excess O2 최적화',
-                description: 'Product Description',
+                description: 'Hot Oil Heater에 O2 및 CO2 센서 설치를 통한 연소 효율 향상',
                 image: 'black-watch.jpg',
-                price: 72,
-                category: 'Infra운영팀',
-                quantity: 61,
-                inventoryStatus: '전진형 PM, 한규진PM, 유희선 PM',
-                rating: 4
+                invest: 8.4,
+                org: 'Infra운영팀',
+                saving: 2.0,
+                emp: '전진형 PM, 한규진PM, 유희선 PM',
+                roi: 4.2
             },
             {
                 id: '1002',
                 site: 'OH2',
-                name: ' 지능형 공조 제어 시스템 구축',
-                description: 'Product Description',
+                name: ' 전극 Coater Dryer Hot Oil 공급 온도 조정',
+                description: 'Hot Oil 공급 온도 하향 조정을 통해 히터 효율 개선. 양산 Site 라인 별 공급 온도 검토.',
                 image: 'blue-band.jpg',
-                price: 79,
-                category: 'Infra운영팀',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3
+                invest: 0,
+                org: 'Infra운영팀',
+                saving: 21.5,
+                emp: '김양현PM, 유희선PM, 전진형PM, 정유림PM',
+                roi: 0
             },
             {
                 id: '1003',
                 site: 'OH2',
-                name: 'Blue T-Shirt',
-                description: 'Product Description',
+                name: '전극 Clean Room 환기횟수 축소',
+                description: '전극 Clean Class 실측 Particle Data 기반, BFU OFF',
                 image: 'blue-t-shirt.jpg',
-                price: 29,
-                category: 'Infra운영팀',
-                quantity: 25,
-                inventoryStatus: 'INSTOCK',
-                rating: 5
+                invest: 0,
+                org: '전극공정기술팀, Infra기술/운영팀',
+                saving: 4.0,
+                emp: '김양현PM, 유희선PM, 오상민PM, 이정원PM',
+                roi: 0
             },
             {
                 id: '1004',
                 site: 'OH2',
-                name: 'Bracelet',
-                description: 'Product Description',
+                name: 'Cooling Water 자동스케일제거장치 도입',
+                description: '스케일 제거 장치 도입을 통한 냉각수 시스템 무약품 운영 및 수질 개선을 통한 유지/보수 비용 및 동력비 절감',
                 image: 'bracelet.jpg',
-                price: 15,
-                category: 'Infra운영팀',
-                quantity: 73,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 3.8,
+                org: 'Infra기술팀',
+                saving: 2.5,
+                emp: '조상원PM, 이정은PM',
+                roi: 1.5
             },
             {
                 id: '1005',
@@ -67,11 +67,11 @@ export const ProductService = {
                 name: 'Brown Purse',
                 description: 'Product Description',
                 image: 'brown-purse.jpg',
-                price: 120,
-                category: 'Infra운영팀',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4
+                invest: 120,
+                org: 'Infra운영팀',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4
             },
             {
                 id: '1006',
@@ -79,11 +79,11 @@ export const ProductService = {
                 name: 'Chakra Bracelet',
                 description: 'Product Description',
                 image: 'chakra-bracelet.jpg',
-                price: 32,
-                category: 'Infra운영팀',
-                quantity: 5,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3
+                invest: 32,
+                org: 'Infra운영팀',
+                saving: 5,
+                emp: 'LOWSTOCK',
+                roi: 3
             },
             {
                 id: '1007',
@@ -91,11 +91,11 @@ export const ProductService = {
                 name: 'Galaxy Earrings',
                 description: 'Product Description',
                 image: 'galaxy-earrings.jpg',
-                price: 34,
-                category: 'Infra운영팀',
-                quantity: 23,
-                inventoryStatus: 'INSTOCK',
-                rating: 5
+                invest: 34,
+                org: 'Infra운영팀',
+                saving: 23,
+                emp: 'INSTOCK',
+                roi: 5
             },
             {
                 id: '1008',
@@ -103,11 +103,11 @@ export const ProductService = {
                 name: 'Game Controller',
                 description: 'Product Description',
                 image: 'game-controller.jpg',
-                price: 99,
-                category: 'Infra운영팀',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 4
+                invest: 99,
+                org: 'Infra운영팀',
+                saving: 2,
+                emp: 'LOWSTOCK',
+                roi: 4
             },
             {
                 id: '1009',
@@ -115,11 +115,11 @@ export const ProductService = {
                 name: 'Gaming Set',
                 description: 'Product Description',
                 image: 'gaming-set.jpg',
-                price: 299,
-                category: 'Infra운영팀',
-                quantity: 63,
-                inventoryStatus: 'INSTOCK',
-                rating: 3
+                invest: 299,
+                org: 'Infra운영팀',
+                saving: 63,
+                emp: 'INSTOCK',
+                roi: 3
             },
             {
                 id: '1010',
@@ -127,11 +127,11 @@ export const ProductService = {
                 name: 'Gold Phone Case',
                 description: 'Product Description',
                 image: 'gold-phone-case.jpg',
-                price: 24,
-                category: 'Infra운영팀',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4
+                invest: 24,
+                org: 'Infra운영팀',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4
             },
             {
                 id: '1011',
@@ -139,11 +139,11 @@ export const ProductService = {
                 name: 'Green Earbuds',
                 description: 'Product Description',
                 image: 'green-earbuds.jpg',
-                price: 89,
-                category: 'Electronics',
-                quantity: 23,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 89,
+                org: 'Electronics',
+                saving: 23,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1012',
@@ -151,11 +151,11 @@ export const ProductService = {
                 name: 'Green T-Shirt',
                 description: 'Product Description',
                 image: 'green-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 74,
-                inventoryStatus: 'INSTOCK',
-                rating: 5
+                invest: 49,
+                org: 'Clothing',
+                saving: 74,
+                emp: 'INSTOCK',
+                roi: 5
             },
             {
                 id: '1013',
@@ -163,11 +163,11 @@ export const ProductService = {
                 name: 'Grey T-Shirt',
                 description: 'Product Description',
                 image: 'grey-t-shirt.jpg',
-                price: 48,
-                category: 'Clothing',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 3
+                invest: 48,
+                org: 'Clothing',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 3
             },
             {
                 id: '1014',
@@ -175,11 +175,11 @@ export const ProductService = {
                 name: 'Headphones',
                 description: 'Product Description',
                 image: 'headphones.jpg',
-                price: 175,
-                category: 'Electronics',
-                quantity: 8,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 5
+                invest: 175,
+                org: 'Electronics',
+                saving: 8,
+                emp: 'LOWSTOCK',
+                roi: 5
             },
             {
                 id: '1015',
@@ -187,11 +187,11 @@ export const ProductService = {
                 name: 'Light Green T-Shirt',
                 description: 'Product Description',
                 image: 'light-green-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 34,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 49,
+                org: 'Clothing',
+                saving: 34,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1016',
@@ -199,11 +199,11 @@ export const ProductService = {
                 name: 'Lime Band',
                 description: 'Product Description',
                 image: 'lime-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 12,
-                inventoryStatus: 'INSTOCK',
-                rating: 3
+                invest: 79,
+                org: 'Fitness',
+                saving: 12,
+                emp: 'INSTOCK',
+                roi: 3
             },
             {
                 id: '1017',
@@ -211,11 +211,11 @@ export const ProductService = {
                 name: 'Mini Speakers',
                 description: 'Product Description',
                 image: 'mini-speakers.jpg',
-                price: 85,
-                category: 'Clothing',
-                quantity: 42,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 85,
+                org: 'Clothing',
+                saving: 42,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1018',
@@ -223,11 +223,11 @@ export const ProductService = {
                 name: 'Painted Phone Case',
                 description: 'Product Description',
                 image: 'painted-phone-case.jpg',
-                price: 56,
-                category: 'Accessories',
-                quantity: 41,
-                inventoryStatus: 'INSTOCK',
-                rating: 5
+                invest: 56,
+                org: 'Accessories',
+                saving: 41,
+                emp: 'INSTOCK',
+                roi: 5
             },
             {
                 id: '1019',
@@ -235,11 +235,11 @@ export const ProductService = {
                 name: 'Pink Band',
                 description: 'Product Description',
                 image: 'pink-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 63,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 79,
+                org: 'Fitness',
+                saving: 63,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1020',
@@ -247,11 +247,11 @@ export const ProductService = {
                 name: 'Pink Purse',
                 description: 'Product Description',
                 image: 'pink-purse.jpg',
-                price: 110,
-                category: 'Accessories',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4
+                invest: 110,
+                org: 'Accessories',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4
             },
             {
                 id: '1021',
@@ -259,11 +259,11 @@ export const ProductService = {
                 name: 'Purple Band',
                 description: 'Product Description',
                 image: 'purple-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 6,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3
+                invest: 79,
+                org: 'Fitness',
+                saving: 6,
+                emp: 'LOWSTOCK',
+                roi: 3
             },
             {
                 id: '1022',
@@ -271,11 +271,11 @@ export const ProductService = {
                 name: 'Purple Gemstone Necklace',
                 description: 'Product Description',
                 image: 'purple-gemstone-necklace.jpg',
-                price: 45,
-                category: 'Accessories',
-                quantity: 62,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 45,
+                org: 'Accessories',
+                saving: 62,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1023',
@@ -283,11 +283,11 @@ export const ProductService = {
                 name: 'Purple T-Shirt',
                 description: 'Product Description',
                 image: 'purple-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 5
+                invest: 49,
+                org: 'Clothing',
+                saving: 2,
+                emp: 'LOWSTOCK',
+                roi: 5
             },
             {
                 id: '1024',
@@ -295,11 +295,11 @@ export const ProductService = {
                 name: 'Shoes',
                 description: 'Product Description',
                 image: 'shoes.jpg',
-                price: 64,
-                category: 'Clothing',
-                quantity: 0,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 64,
+                org: 'Clothing',
+                saving: 0,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1025',
@@ -307,11 +307,11 @@ export const ProductService = {
                 name: 'Sneakers',
                 description: 'Product Description',
                 image: 'sneakers.jpg',
-                price: 78,
-                category: 'Clothing',
-                quantity: 52,
-                inventoryStatus: 'INSTOCK',
-                rating: 4
+                invest: 78,
+                org: 'Clothing',
+                saving: 52,
+                emp: 'INSTOCK',
+                roi: 4
             },
             {
                 id: '1026',
@@ -319,11 +319,11 @@ export const ProductService = {
                 name: 'Teal T-Shirt',
                 description: 'Product Description',
                 image: 'teal-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 3,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3
+                invest: 49,
+                org: 'Clothing',
+                saving: 3,
+                emp: 'LOWSTOCK',
+                roi: 3
             },
             {
                 id: '1027',
@@ -331,11 +331,11 @@ export const ProductService = {
                 name: 'Yellow Earbuds',
                 description: 'Product Description',
                 image: 'yellow-earbuds.jpg',
-                price: 89,
-                category: 'Electronics',
-                quantity: 35,
-                inventoryStatus: 'INSTOCK',
-                rating: 3
+                invest: 89,
+                org: 'Electronics',
+                saving: 35,
+                emp: 'INSTOCK',
+                roi: 3
             },
             {
                 id: '1028',
@@ -343,11 +343,11 @@ export const ProductService = {
                 name: 'Yoga Mat',
                 description: 'Product Description',
                 image: 'yoga-mat.jpg',
-                price: 20,
-                category: 'Fitness',
-                quantity: 15,
-                inventoryStatus: 'INSTOCK',
-                rating: 5
+                invest: 20,
+                org: 'Fitness',
+                saving: 15,
+                emp: 'INSTOCK',
+                roi: 5
             },
             {
                 id: '1029',
@@ -355,11 +355,11 @@ export const ProductService = {
                 name: 'Yoga Set',
                 description: 'Product Description',
                 image: 'yoga-set.jpg',
-                price: 20,
-                category: 'Fitness',
-                quantity: 25,
-                inventoryStatus: 'INSTOCK',
-                rating: 8
+                invest: 20,
+                org: 'Fitness',
+                saving: 25,
+                emp: 'INSTOCK',
+                roi: 8
             }
         ];
     },
@@ -372,18 +372,18 @@ export const ProductService = {
                 name: 'Bamboo Watch',
                 description: 'Product Description',
                 image: 'bamboo-watch.jpg',
-                price: 65,
-                category: 'Accessories',
-                quantity: 24,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 65,
+                org: 'Accessories',
+                saving: 24,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1000-0',
                         productsite: 'f230fh0g3',
                         date: '2020-09-13',
                         amount: 65,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'David James',
                         status: 'PENDING'
                     },
@@ -392,7 +392,7 @@ export const ProductService = {
                         productsite: 'f230fh0g3',
                         date: '2020-05-14',
                         amount: 130,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Leon Rodrigues',
                         status: 'DELIVERED'
                     },
@@ -401,7 +401,7 @@ export const ProductService = {
                         productsite: 'f230fh0g3',
                         date: '2019-01-04',
                         amount: 65,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Juan Alejandro',
                         status: 'RETURNED'
                     },
@@ -410,7 +410,7 @@ export const ProductService = {
                         productsite: 'f230fh0g3',
                         date: '2020-09-13',
                         amount: 195,
-                        quantity: 3,
+                        saving: 3,
                         customer: 'Claire Morrow',
                         status: 'CANCELLED'
                     }
@@ -422,18 +422,18 @@ export const ProductService = {
                 name: 'Black Watch',
                 description: 'Product Description',
                 image: 'black-watch.jpg',
-                price: 72,
-                category: 'Accessories',
-                quantity: 61,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 72,
+                org: 'Accessories',
+                saving: 61,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1001-0',
                         productsite: 'nvklal433',
                         date: '2020-05-14',
                         amount: 72,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Maisha Jefferson',
                         status: 'DELIVERED'
                     },
@@ -442,7 +442,7 @@ export const ProductService = {
                         productsite: 'nvklal433',
                         date: '2020-02-28',
                         amount: 144,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Octavia Murillo',
                         status: 'PENDING'
                     }
@@ -454,18 +454,18 @@ export const ProductService = {
                 name: 'Blue Band',
                 description: 'Product Description',
                 image: 'blue-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3,
+                invest: 79,
+                org: 'Fitness',
+                saving: 2,
+                emp: 'LOWSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1002-0',
                         productsite: 'zz21cz3c1',
                         date: '2020-07-05',
                         amount: 79,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Stacey Leja',
                         status: 'DELIVERED'
                     },
@@ -474,7 +474,7 @@ export const ProductService = {
                         productsite: 'zz21cz3c1',
                         date: '2020-02-06',
                         amount: 79,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Ashley Wickens',
                         status: 'DELIVERED'
                     }
@@ -486,11 +486,11 @@ export const ProductService = {
                 name: 'Blue T-Shirt',
                 description: 'Product Description',
                 image: 'blue-t-shirt.jpg',
-                price: 29,
-                category: 'Clothing',
-                quantity: 25,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 29,
+                org: 'Clothing',
+                saving: 25,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: []
             },
             {
@@ -499,18 +499,18 @@ export const ProductService = {
                 name: 'Bracelet',
                 description: 'Product Description',
                 image: 'bracelet.jpg',
-                price: 15,
-                category: 'Accessories',
-                quantity: 73,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 15,
+                org: 'Accessories',
+                saving: 73,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1004-0',
                         productsite: 'h456wer53',
                         date: '2020-09-05',
                         amount: 60,
-                        quantity: 4,
+                        saving: 4,
                         customer: 'Mayumi Misaki',
                         status: 'PENDING'
                     },
@@ -519,7 +519,7 @@ export const ProductService = {
                         productsite: 'h456wer53',
                         date: '2019-04-16',
                         amount: 2,
-                        quantity: 30,
+                        saving: 30,
                         customer: 'Francesco Salvatore',
                         status: 'DELIVERED'
                     }
@@ -531,18 +531,18 @@ export const ProductService = {
                 name: 'Brown Purse',
                 description: 'Product Description',
                 image: 'brown-purse.jpg',
-                price: 120,
-                category: 'Accessories',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4,
+                invest: 120,
+                org: 'Accessories',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1005-0',
                         productsite: 'av2231fwg',
                         date: '2020-01-25',
                         amount: 120,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Isabel Sinclair',
                         status: 'RETURNED'
                     },
@@ -551,7 +551,7 @@ export const ProductService = {
                         productsite: 'av2231fwg',
                         date: '2019-03-12',
                         amount: 240,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Lionel Clifford',
                         status: 'DELIVERED'
                     },
@@ -560,7 +560,7 @@ export const ProductService = {
                         productsite: 'av2231fwg',
                         date: '2019-05-05',
                         amount: 120,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Cody Chavez',
                         status: 'DELIVERED'
                     }
@@ -572,18 +572,18 @@ export const ProductService = {
                 name: 'Chakra Bracelet',
                 description: 'Product Description',
                 image: 'chakra-bracelet.jpg',
-                price: 32,
-                category: 'Accessories',
-                quantity: 5,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3,
+                invest: 32,
+                org: 'Accessories',
+                saving: 5,
+                emp: 'LOWSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1006-0',
                         productsite: 'bib36pfvm',
                         date: '2020-02-24',
                         amount: 32,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Arvin Darci',
                         status: 'DELIVERED'
                     },
@@ -592,7 +592,7 @@ export const ProductService = {
                         productsite: 'bib36pfvm',
                         date: '2020-01-14',
                         amount: 64,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Izzy Jones',
                         status: 'PENDING'
                     }
@@ -604,18 +604,18 @@ export const ProductService = {
                 name: 'Galaxy Earrings',
                 description: 'Product Description',
                 image: 'galaxy-earrings.jpg',
-                price: 34,
-                category: 'Accessories',
-                quantity: 23,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 34,
+                org: 'Accessories',
+                saving: 23,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1007-0',
                         productsite: 'mbvjkgip5',
                         date: '2020-06-19',
                         amount: 34,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Jennifer Smith',
                         status: 'DELIVERED'
                     }
@@ -627,18 +627,18 @@ export const ProductService = {
                 name: 'Game Controller',
                 description: 'Product Description',
                 image: 'game-controller.jpg',
-                price: 99,
-                category: 'Electronics',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 4,
+                invest: 99,
+                org: 'Electronics',
+                saving: 2,
+                emp: 'LOWSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1008-0',
                         productsite: 'vbb124btr',
                         date: '2020-01-05',
                         amount: 99,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Jeanfrancois David',
                         status: 'DELIVERED'
                     },
@@ -647,7 +647,7 @@ export const ProductService = {
                         productsite: 'vbb124btr',
                         date: '2020-01-19',
                         amount: 198,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Ivar Greenwood',
                         status: 'RETURNED'
                     }
@@ -659,18 +659,18 @@ export const ProductService = {
                 name: 'Gaming Set',
                 description: 'Product Description',
                 image: 'gaming-set.jpg',
-                price: 299,
-                category: 'Electronics',
-                quantity: 63,
-                inventoryStatus: 'INSTOCK',
-                rating: 3,
+                invest: 299,
+                org: 'Electronics',
+                saving: 63,
+                emp: 'INSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1009-0',
                         productsite: 'cm230f032',
                         date: '2020-06-24',
                         amount: 299,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Kadeem Mujtaba',
                         status: 'PENDING'
                     },
@@ -679,7 +679,7 @@ export const ProductService = {
                         productsite: 'cm230f032',
                         date: '2020-05-11',
                         amount: 299,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Ashley Wickens',
                         status: 'DELIVERED'
                     },
@@ -688,7 +688,7 @@ export const ProductService = {
                         productsite: 'cm230f032',
                         date: '2019-02-07',
                         amount: 299,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Julie Johnson',
                         status: 'DELIVERED'
                     },
@@ -697,7 +697,7 @@ export const ProductService = {
                         productsite: 'cm230f032',
                         date: '2020-04-26',
                         amount: 299,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Tony Costa',
                         status: 'CANCELLED'
                     }
@@ -709,18 +709,18 @@ export const ProductService = {
                 name: 'Gold Phone Case',
                 description: 'Product Description',
                 image: 'gold-phone-case.jpg',
-                price: 24,
-                category: 'Accessories',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4,
+                invest: 24,
+                org: 'Accessories',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1010-0',
                         productsite: 'plb34234v',
                         date: '2020-02-04',
                         amount: 24,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'James Butt',
                         status: 'DELIVERED'
                     },
@@ -729,7 +729,7 @@ export const ProductService = {
                         productsite: 'plb34234v',
                         date: '2020-05-05',
                         amount: 48,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Josephine Darakjy',
                         status: 'DELIVERED'
                     }
@@ -741,18 +741,18 @@ export const ProductService = {
                 name: 'Green Earbuds',
                 description: 'Product Description',
                 image: 'green-earbuds.jpg',
-                price: 89,
-                category: 'Electronics',
-                quantity: 23,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 89,
+                org: 'Electronics',
+                saving: 23,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1011-0',
                         productsite: '4920nnc2d',
                         date: '2020-06-01',
                         amount: 89,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Art Venere',
                         status: 'DELIVERED'
                     }
@@ -764,18 +764,18 @@ export const ProductService = {
                 name: 'Green T-Shirt',
                 description: 'Product Description',
                 image: 'green-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 74,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 49,
+                org: 'Clothing',
+                saving: 74,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1012-0',
                         productsite: '250vm23cc',
                         date: '2020-02-05',
                         amount: 49,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Lenna Paprocki',
                         status: 'DELIVERED'
                     },
@@ -784,7 +784,7 @@ export const ProductService = {
                         productsite: '250vm23cc',
                         date: '2020-02-15',
                         amount: 49,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Donette Foller',
                         status: 'PENDING'
                     }
@@ -796,18 +796,18 @@ export const ProductService = {
                 name: 'Grey T-Shirt',
                 description: 'Product Description',
                 image: 'grey-t-shirt.jpg',
-                price: 48,
-                category: 'Clothing',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 3,
+                invest: 48,
+                org: 'Clothing',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1013-0',
                         productsite: 'fldsmn31b',
                         date: '2020-04-01',
                         amount: 48,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Simona Morasca',
                         status: 'DELIVERED'
                     }
@@ -819,18 +819,18 @@ export const ProductService = {
                 name: 'Headphones',
                 description: 'Product Description',
                 image: 'headphones.jpg',
-                price: 175,
-                category: 'Electronics',
-                quantity: 8,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 5,
+                invest: 175,
+                org: 'Electronics',
+                saving: 8,
+                emp: 'LOWSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1014-0',
                         productsite: 'waas1x2as',
                         date: '2020-05-15',
                         amount: 175,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Lenna Paprocki',
                         status: 'DELIVERED'
                     },
@@ -839,7 +839,7 @@ export const ProductService = {
                         productsite: 'waas1x2as',
                         date: '2020-01-02',
                         amount: 175,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Donette Foller',
                         status: 'CANCELLED'
                     }
@@ -851,18 +851,18 @@ export const ProductService = {
                 name: 'Light Green T-Shirt',
                 description: 'Product Description',
                 image: 'light-green-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 34,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 49,
+                org: 'Clothing',
+                saving: 34,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1015-0',
                         productsite: 'vb34btbg5',
                         date: '2020-07-02',
                         amount: 98,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Mitsue Tollner',
                         status: 'DELIVERED'
                     }
@@ -874,11 +874,11 @@ export const ProductService = {
                 name: 'Lime Band',
                 description: 'Product Description',
                 image: 'lime-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 12,
-                inventoryStatus: 'INSTOCK',
-                rating: 3,
+                invest: 79,
+                org: 'Fitness',
+                saving: 12,
+                emp: 'INSTOCK',
+                roi: 3,
                 orders: []
             },
             {
@@ -887,18 +887,18 @@ export const ProductService = {
                 name: 'Mini Speakers',
                 description: 'Product Description',
                 image: 'mini-speakers.jpg',
-                price: 85,
-                category: 'Clothing',
-                quantity: 42,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 85,
+                org: 'Clothing',
+                saving: 42,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1017-0',
                         productsite: 'v435nn85n',
                         date: '2020-07-12',
                         amount: 85,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Minna Amigon',
                         status: 'DELIVERED'
                     }
@@ -910,18 +910,18 @@ export const ProductService = {
                 name: 'Painted Phone Case',
                 description: 'Product Description',
                 image: 'painted-phone-case.jpg',
-                price: 56,
-                category: 'Accessories',
-                quantity: 41,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 56,
+                org: 'Accessories',
+                saving: 41,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1018-0',
                         productsite: '09zx9c0zc',
                         date: '2020-07-01',
                         amount: 56,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Abel Maclead',
                         status: 'DELIVERED'
                     },
@@ -930,7 +930,7 @@ export const ProductService = {
                         productsite: '09zx9c0zc',
                         date: '2020-05-02',
                         amount: 56,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Minna Amigon',
                         status: 'RETURNED'
                     }
@@ -942,11 +942,11 @@ export const ProductService = {
                 name: 'Pink Band',
                 description: 'Product Description',
                 image: 'pink-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 63,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 79,
+                org: 'Fitness',
+                saving: 63,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: []
             },
             {
@@ -955,18 +955,18 @@ export const ProductService = {
                 name: 'Pink Purse',
                 description: 'Product Description',
                 image: 'pink-purse.jpg',
-                price: 110,
-                category: 'Accessories',
-                quantity: 0,
-                inventoryStatus: 'OUTOFSTOCK',
-                rating: 4,
+                invest: 110,
+                org: 'Accessories',
+                saving: 0,
+                emp: 'OUTOFSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1020-0',
                         productsite: 'r23fwf2w3',
                         date: '2020-05-29',
                         amount: 110,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Kiley Caldarera',
                         status: 'DELIVERED'
                     },
@@ -975,7 +975,7 @@ export const ProductService = {
                         productsite: 'r23fwf2w3',
                         date: '2020-02-11',
                         amount: 220,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Graciela Ruta',
                         status: 'DELIVERED'
                     }
@@ -987,18 +987,18 @@ export const ProductService = {
                 name: 'Purple Band',
                 description: 'Product Description',
                 image: 'purple-band.jpg',
-                price: 79,
-                category: 'Fitness',
-                quantity: 6,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3,
+                invest: 79,
+                org: 'Fitness',
+                saving: 6,
+                emp: 'LOWSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1021-0',
                         productsite: 'pxpzczo23',
                         date: '2020-02-02',
                         amount: 79,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Cammy Albares',
                         status: 'DELIVERED'
                     }
@@ -1010,18 +1010,18 @@ export const ProductService = {
                 name: 'Purple Gemstone Necklace',
                 description: 'Product Description',
                 image: 'purple-gemstone-necklace.jpg',
-                price: 45,
-                category: 'Accessories',
-                quantity: 62,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 45,
+                org: 'Accessories',
+                saving: 62,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1022-0',
                         productsite: '2c42cb5cb',
                         date: '2020-06-29',
                         amount: 45,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Mattie Poquette',
                         status: 'DELIVERED'
                     },
@@ -1030,7 +1030,7 @@ export const ProductService = {
                         productsite: '2c42cb5cb',
                         date: '2020-02-11',
                         amount: 135,
-                        quantity: 3,
+                        saving: 3,
                         customer: 'Meaghan Garufi',
                         status: 'DELIVERED'
                     }
@@ -1042,18 +1042,18 @@ export const ProductService = {
                 name: 'Purple T-Shirt',
                 description: 'Product Description',
                 image: 'purple-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 2,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 5,
+                invest: 49,
+                org: 'Clothing',
+                saving: 2,
+                emp: 'LOWSTOCK',
+                roi: 5,
                 orders: [
                     {
                         id: '1023-0',
                         productsite: '5k43kkk23',
                         date: '2020-04-15',
                         amount: 49,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Gladys Rim',
                         status: 'RETURNED'
                     }
@@ -1065,11 +1065,11 @@ export const ProductService = {
                 name: 'Shoes',
                 description: 'Product Description',
                 image: 'shoes.jpg',
-                price: 64,
-                category: 'Clothing',
-                quantity: 0,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 64,
+                org: 'Clothing',
+                saving: 0,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: []
             },
             {
@@ -1078,18 +1078,18 @@ export const ProductService = {
                 name: 'Sneakers',
                 description: 'Product Description',
                 image: 'sneakers.jpg',
-                price: 78,
-                category: 'Clothing',
-                quantity: 52,
-                inventoryStatus: 'INSTOCK',
-                rating: 4,
+                invest: 78,
+                org: 'Clothing',
+                saving: 52,
+                emp: 'INSTOCK',
+                roi: 4,
                 orders: [
                     {
                         id: '1025-0',
                         productsite: 'nbm5mv45n',
                         date: '2020-02-19',
                         amount: 78,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Yuki Whobrey',
                         status: 'DELIVERED'
                     },
@@ -1098,7 +1098,7 @@ export const ProductService = {
                         productsite: 'nbm5mv45n',
                         date: '2020-05-21',
                         amount: 78,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Fletcher Flosi',
                         status: 'PENDING'
                     }
@@ -1110,18 +1110,18 @@ export const ProductService = {
                 name: 'Teal T-Shirt',
                 description: 'Product Description',
                 image: 'teal-t-shirt.jpg',
-                price: 49,
-                category: 'Clothing',
-                quantity: 3,
-                inventoryStatus: 'LOWSTOCK',
-                rating: 3,
+                invest: 49,
+                org: 'Clothing',
+                saving: 3,
+                emp: 'LOWSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1026-0',
                         productsite: 'zx23zc42c',
                         date: '2020-04-24',
                         amount: 98,
-                        quantity: 2,
+                        saving: 2,
                         customer: 'Bette Nicka',
                         status: 'DELIVERED'
                     }
@@ -1133,18 +1133,18 @@ export const ProductService = {
                 name: 'Yellow Earbuds',
                 description: 'Product Description',
                 image: 'yellow-earbuds.jpg',
-                price: 89,
-                category: 'Electronics',
-                quantity: 35,
-                inventoryStatus: 'INSTOCK',
-                rating: 3,
+                invest: 89,
+                org: 'Electronics',
+                saving: 35,
+                emp: 'INSTOCK',
+                roi: 3,
                 orders: [
                     {
                         id: '1027-0',
                         productsite: 'acvx872gc',
                         date: '2020-01-29',
                         amount: 89,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Veronika Inouye',
                         status: 'DELIVERED'
                     },
@@ -1153,7 +1153,7 @@ export const ProductService = {
                         productsite: 'acvx872gc',
                         date: '2020-06-11',
                         amount: 89,
-                        quantity: 1,
+                        saving: 1,
                         customer: 'Willard Kolmetz',
                         status: 'DELIVERED'
                     }
@@ -1165,11 +1165,11 @@ export const ProductService = {
                 name: 'Yoga Mat',
                 description: 'Product Description',
                 image: 'yoga-mat.jpg',
-                price: 20,
-                category: 'Fitness',
-                quantity: 15,
-                inventoryStatus: 'INSTOCK',
-                rating: 5,
+                invest: 20,
+                org: 'Fitness',
+                saving: 15,
+                emp: 'INSTOCK',
+                roi: 5,
                 orders: []
             },
             {
@@ -1178,18 +1178,18 @@ export const ProductService = {
                 name: 'Yoga Set',
                 description: 'Product Description',
                 image: 'yoga-set.jpg',
-                price: 20,
-                category: 'Fitness',
-                quantity: 25,
-                inventoryStatus: 'INSTOCK',
-                rating: 8,
+                invest: 20,
+                org: 'Fitness',
+                saving: 25,
+                emp: 'INSTOCK',
+                roi: 8,
                 orders: [
                     {
                         id: '1029-0',
                         productsite: 'gwuby345v',
                         date: '2020-02-14',
                         amount: 4,
-                        quantity: 80,
+                        saving: 80,
                         customer: 'Maryann Royster',
                         status: 'DELIVERED'
                     }
