@@ -11,7 +11,7 @@ function setChartData() {
     const documentStyle = getComputedStyle(document.documentElement);
 
     return {
-        labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+        labels: ['Pool', '투심', 'M/P', '실행'],
         datasets: [
             {
                 type: 'bar',
